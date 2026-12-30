@@ -1,5 +1,3 @@
-### Abdullah Rehan
-
 I like building real apps, backends, and ML pipelines.
 
 ---
