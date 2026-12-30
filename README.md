@@ -18,7 +18,7 @@ Civic iOS app (SwiftUI + Supabase PostGIS) helping locate verified blood banks a
 ### ML & Backend Systems
 
 **Multi-GPU Video ML & Computer Vision Pipeline**  
-- Fine-tuned custom PyTorch NAFNet generator and discriminator checkpoints across a 3-stage cosine learning-rate schedule on Colab T4 GPUs with dataset versioning synced via HuggingFace.
+- Fine-tuned custom PyTorch NAFNet generator and discriminator checkpoints across a 3-stage cosine learning-rate schedule on GPUs with dataset versioning synced via HuggingFace.
 - Wrote a crash-resumable SQLite GPU orchestrator keeping neural weights resident in VRAM across 6 concurrent T4/L4 GPUs, cutting compute cost 3.5× to 4.5×.
 
 **RLHF & DPO Annotation Platform**  
