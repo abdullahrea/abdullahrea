@@ -1,12 +1,10 @@
 ### Abdullah Rehan
 
-19-year-old iOS, Backend & ML Engineer based in Lahore, Pakistan (working remote worldwide).
-
-I like building real apps, backends, and ML pipelines end-to-end and shipping fast.
+I like building real apps, backends, and ML pipelines.
 
 ---
 
-### Things I Built
+### Thing I Builded
 
 **CalVance** ([App Store](https://apps.apple.com/us/app/calvance/id6784618871) · [calvance.online](https://calvance.online))  
 AI nutrition and fitness tracking iOS app built with SwiftUI, Supabase, PostgreSQL, and RevenueCat. Includes AI meal photo macro logging, USDA and Open Food Facts barcode scanning, offline-first sync, Curve25519 + AES-256-GCM encrypted multiplayer duels, a React/Vite web app, and a TypeScript admin panel.
