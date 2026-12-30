@@ -17,9 +17,9 @@ Civic iOS app (SwiftUI + Supabase PostGIS) helping locate verified blood banks a
 
 ### ML & Backend Systems
 
-**Neural Video Restoration & Multi-GPU Pipeline**  
-- Fine-tuned custom PyTorch NAFNet generator and discriminator checkpoints across a 3-stage cosine learning-rate curriculum on Colab T4 GPUs using mined motion pairs and synthetic matte packs synced via HuggingFace.
-- Built a multi-stage computer vision pipeline combining calibrated inverse-alpha matting, ProPainter + RAFT optical-flow inpainting, YuNet ONNX face detection, and YOLOv8 + EasyOCR scene and pose tracking across 720p to 4K video (<2.6 outside-mask MAE).
+**Multi-GPU Video ML & Computer Vision Pipeline**  
+- Fine-tuned custom PyTorch NAFNet generator and discriminator checkpoints across a 3-stage cosine learning-rate schedule on Colab T4 GPUs with dataset versioning synced via HuggingFace.
+- Built a high-resolution (720p to 4K) video processing pipeline combining PyTorch vision models, RAFT optical flow, YuNet ONNX face detection, and YOLOv8 + EasyOCR scene and pose tracking.
 - Wrote a crash-resumable SQLite GPU orchestrator keeping neural weights resident in VRAM across 6 concurrent T4/L4 GPUs, cutting compute cost 3.5× to 4.5×.
 
 **RLHF & DPO Annotation Platform**  
@@ -32,7 +32,7 @@ Dockerized FastAPI RLHF and DPO annotation platform with 30-minute task leases, 
 - **Languages:** Swift, Python, TypeScript, JavaScript, SQL (PLpgSQL), C, C++, Kotlin, Java, Bash, HCL
 - **Mobile & Web:** SwiftUI, UIKit, Liquid Glass, StoreKit 2, RevenueCat, HealthKit, React, Next.js, Vite, Tailwind CSS
 - **Backend & Infra:** FastAPI, Node.js, Bun, Supabase, PostgreSQL, PostGIS, Docker, Nginx, AWS, GCP, Vercel
-- **AI & ML:** PyTorch, NAFNet, ProPainter, RAFT, YOLOv8, OpenCV, ONNX, EasyOCR, Vision LLMs, RLHF/Evals, HuggingFace
+- **AI & ML:** PyTorch, NAFNet, RAFT, YOLOv8, OpenCV, ONNX, EasyOCR, Vision LLMs, RLHF/Evals, HuggingFace
 
 ---
 
